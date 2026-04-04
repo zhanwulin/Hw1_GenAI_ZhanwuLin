@@ -12,3 +12,6 @@ This repository contains my onboarding assignment for using a coding assistant (
 - git add .
 - git commit -m "message"
 - git push
+
+## Walkthrough Video
+https://www.youtube.com/watch?v=7SXgnsJ-PnY
